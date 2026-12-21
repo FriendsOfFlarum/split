@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "devDependencies": {
-    "flarum-webpack-config": "^3.1.0",
+    "flarum-webpack-config": "^3.1.2",
     "webpack": "^5.104.1",
     "webpack-cli": "^7.2.3",
     "prettier": "^3.3.3",
